@@ -15,7 +15,9 @@ Why this wins pairwise:
   chaperone for the crowd the last one brought along.
 - Dependency texture: a tiny helper, 4,000 transitive strangers,
   and node_modules - install bloat made social.
-- Fresh angle: nobody can say who actually does the work, which
-  is the exact feeling of auditing a dependency tree.
+- Fresh angle: nobody will admit who actually does the work,
+  which is the exact feeling of auditing a dependency tree.
+  Revision: "admit" replaced "tell me" so the crowd sounds
+  guilty, not merely unhelpful.
 - Clean in one pass: setup, image, and punchline land in order,
   with nothing sagging after the final clause.

@@ -19,7 +19,7 @@ import os
 ENTRY = (
     "Just one more, I promise: a chaperone for the 4,000 strangers "
     "my last tiny helper invited into node_modules, because none of "
-    "them will tell me who actually does the work."
+    "them will admit who actually does the work."
 )
 
 
