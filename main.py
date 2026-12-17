@@ -11,7 +11,9 @@ remove them. The turn is social, not technical: deleting
 transitive packages feels like firing people the agent
 never hired, which is exactly how a bloated tree feels to
 maintain. The punchline is the last clause, so nothing
-sags after it.
+sags after it. Revised after a first read: the count stays
+a round 900 so the line lands in one pass, and "please"
+keeps the pleading voice the brief asks for.
 """
 
 import os
