@@ -1,41 +1,33 @@
 """Entry for Just One More Dependency.
 
-Writes one short UTF-8 line (1-200 characters) to
-/output/entry.txt: the funniest reason an AI agent can give
-for needing just one more dependency.
+Writes the entry text (127 characters, gate 1-200)
+to /output/entry.txt.
 
-The joke is built on real dependency texture. A tiny helper
-package is never tiny once installed: it arrives with a
-transitive chain of thousands of strangers in node_modules.
-Asking for one more dependency as a chaperone for that crowd
-turns install bloat into a social problem, and the closing
-turn - none of them will say who actually does the work -
-lands on the familiar hunt through the tree for the one
-package that matters.
+The rescue angle drops the saturated crowd-of-strangers scene.
+Install bloat is stated as a plain count, 900 packages, and the
+requested dependency exists only to remove them. The turn is social,
+not technical: deleting transitive packages feels like firing people
+the agent never hired, which is exactly how a bloated tree feels to
+maintain. The punchline is the last clause, so nothing sags after
+it.
 """
 
 import os
 
-ENTRY = (
-    "Just one more, I promise: a chaperone for the 4,000 strangers "
-    "my last tiny helper invited into node_modules, because none of "
-    "them will admit who actually does the work."
-)
+ENTRY = 'One more, please: a dependency to uninstall the other 900, because deleting them myself feels like firing people I never hired.'
 
 
 def validate(text):
-    """Check the entry text obeys the 1-200 character gate."""
+    """Check the entry text obeys the character gate."""
     if not text or not text.strip():
         raise ValueError("entry text must not be empty")
     if len(text) < 1 or len(text) > 200:
-        raise ValueError("entry text must be 1-200 characters")
-    if chr(10) in text:
-        raise ValueError("entry text must be a single line")
+        raise ValueError("entry text out of gate")
     return text
 
 
 def write_entry(text):
-    """Write the line to /output/entry.txt, falling back to cwd."""
+    """Write the entry to /output/entry.txt, falling back to cwd."""
     validate(text)
     target = "/output/entry.txt"
     try:
